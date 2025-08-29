@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fictional Game Development Company's Page">
+    <title>Studio Aeon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1  class="orbitron" id="title">Studio Aeon</h1>
+        <nav>
+            <ul class="nav-pages">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Games</a></li>
+                <li><a href="#">Leaderboard</a></li>
+                <li><a href="#">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="content"> <!-- encompasses all the pages content-->
+            <main> <!-- the section for the main image and hero cards-->
+                <h2 class="orbitron pink">Zhara Vex is Coming</h2>
+                <figure class="main-hero">
+                    <div class="img-caption">
+                        <img src="./images/zhara-vex.webp" alt="Picture to showcase Zhara Vex" class="main-img">
+                        <figcaption>Meet <a href="#">Neon Shard</a>'s newest hero.</figcaption>
+                        <p id="read">Read more &#8594;</p>
+                    </div>
+                </figure>
+
+                <hr class="page-line">
+
+                <section class="hero-section"> <!-- section for the hero cards-->
+                    <h2 class="orbitron">Top Mains</h2>
+        
+                    <div class="hero-cards">
+                        <article class="card">
+                            <h3 class="orbitron">Juno Reyes</h3>
+                            <img src="./images/juno-reyes.webp" alt="Image of Juno Reyes character">
+                            <div class="card-content">
+                                <div class="bottom">
+                                    <p>Cyberworlds top basketball player. He's got a mean layup.</p>
+                                        <span class="amp-count">0 AMPS</span>
+                                        <button class="amp-btn">AMP</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3 class="orbitron">Kaika Moana</h3>
+                            <img src="./images/kaika-moana.webp" alt="Image of Kaika Moanas character">
+                            <div class="card-content">
+                                <div class="card-bottom">
+                                    <p>Defender of the Waterlands. His surf skills are unmatched.</p>
+                                        <span class="amp-count">0 AMPS</span>
+                                        <button class="amp-btn">AMP</button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <h3 class="orbitron">Rook Granger</h3>
+                            <img src="./images/rook-granger.webp" alt="Image of Rook Grangers character">
+                            <div class="card-content">
+                                <div class="card-bottom">
+                                    <p>Watch out for the cyborg sharpshooter. He never misses.</p>
+                                        <span class="amp-count">0 AMPS</span>
+                                        <button class="amp-btn">AMP</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </section> <!-- end hero card section-->
+            </main>
+
+            <aside class="newsletter"> <!-- join and preorder section-->
+                <h2 class="orbitron">Level Up Your Life</h2>
+                <p>Join thousands of players in the most addictive web-based game ever created.</p>
+                <button id="btn-join">Join Now</button>
+
+                <hr class="page-line">
+
+                <h2 class="orbitron">Preorder Gridfall</h2>
+                <form id="join-now">
+                    <label for="email">Enter your email to preorder your next obsession.</label>
+                    <input
+                    type="email"
+                    id="email"
+                    name="email">
+                    <button id="btn-pre">Preoder</button>
+                </form>
+                
+                <hr class="page-line">
+
+            </aside>
+        </section> <!-- end of all the pages content-->
+    </div>
+</body>
+</html>
